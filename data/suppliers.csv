@@ -1,0 +1,11 @@
+supplier_id,name,city,country,transport_mode,port_of_entry,on_time_rate,defect_rate,role_in_story
+S01,Chenab Leather Works,Sialkot,Pakistan,ocean,Long Beach,0.82,0.025,Main leather source and the biggest single point of failure
+S02,Curtiduria Tres Robles,Leon,Mexico,truck,,0.94,0.010,Backup leather: faster and more reliable but costs more
+S03,Jade Harbor Synthetics,Taichung,Taiwan,ocean,Long Beach,0.92,0.010,Synthetic leather
+S04,Ningbo Brightlink Hardware,Ningbo,China,ocean,Long Beach,0.88,0.020,"Straps, laces, labels and chain kits"
+S05,SoCal Foam & Fabrication,Vernon,USA,truck,,0.96,0.008,Foam sheet
+S06,Piedmont Textile Supply,Gastonia,USA,truck,,0.95,0.007,Lining and thread
+S07,Inland Box & Carton,Ontario,USA,truck,,0.98,0.005,Boxes and cartons
+S08,ReThread Fill Co.,Los Angeles,USA,truck,,0.93,0.015,Recycled heavy bag fill
+S09,Ravi Sports Textiles,Lahore,Pakistan,ocean,Long Beach,0.85,0.020,Hand wraps
+S10,Xiamen Active Goods,Xiamen,China,ocean,Long Beach,0.90,0.018,Mouthguards and jump ropes

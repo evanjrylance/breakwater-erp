@@ -1,0 +1,13 @@
+# Built on the first run by generate_data.py (about 90 MB)
+breakwater.db
+csv_export/
+
+# The app's working copy and temporary files
+working.db
+*.db-journal
+*.tmp
+erp_draft.db
+
+__pycache__/
+.venv/
+.DS_Store

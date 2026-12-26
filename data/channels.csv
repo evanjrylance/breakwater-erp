@@ -1,0 +1,4 @@
+channel,share_of_units,price_vs_list,promised_days,example_customer
+wholesale,0.45,0.55,10,Sporting goods retailers ordering in bulk
+gym,0.25,0.75,5,Boxing gyms buying on account
+online,0.30,1.00,2,Individual buyers on the website

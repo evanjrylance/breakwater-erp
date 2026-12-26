@@ -1,0 +1,29 @@
+item_id,name,item_type,source,uom,list_price,buy_cost,lead_time_days,safety_stock_days,annual_units
+GLV-TR-12,Leather training gloves 12 oz,finished,make,pair,89,,7,14,9000
+GLV-TR-14,Leather training gloves 14 oz,finished,make,pair,94,,7,14,11000
+GLV-TR-16,Leather training gloves 16 oz,finished,make,pair,99,,7,14,12000
+GLV-PRO-10,Pro lace-up fight gloves 10 oz,finished,make,pair,159,,10,14,2500
+GLV-BAG,Synthetic bag gloves,finished,make,pair,54,,7,14,10000
+MIT-FOC,Leather focus mitts,finished,make,pair,79,,7,14,5000
+PAD-THAI,Thai pads,finished,make,pair,129,,7,14,2000
+BAG-HVY-100,Heavy bag 100 lb,finished,make,each,189,,7,14,3000
+HDG-TR,Training headgear,finished,make,each,84,,7,14,4000
+WRP-180,Hand wraps 180 in,finished,buy,pair,14,2.60,60,21,40000
+MTH-GRD,Mouthguard with case,finished,buy,each,19,2.90,50,21,15000
+ROP-SPD,Speed jump rope,finished,buy,each,22,4.10,50,21,12000
+SA-FC-10,Foam core set 10 oz,subassembly,make,pair,,,3,3,
+SA-FC-12,Foam core set 12 oz,subassembly,make,pair,,,3,3,
+SA-FC-14,Foam core set 14 oz,subassembly,make,pair,,,3,3,
+SA-FC-16,Foam core set 16 oz,subassembly,make,pair,,,3,3,
+RM-LTH,Cowhide leather,component,buy,sqft,,2.90,70,14,
+RM-PU,Synthetic leather (PU),component,buy,sqft,,1.30,45,14,
+RM-FOAM,Layered foam sheet,component,buy,sqft,,1.10,10,7,
+RM-LIN,Moisture-wicking lining,component,buy,yard,,2.40,14,10,
+RM-THR,Bonded nylon thread,component,buy,cone,,6.50,14,10,
+RM-FILL,Recycled textile fill,component,buy,lb,,0.18,7,7,
+CP-STRAP,Hook-and-loop wrist strap,component,buy,pair,,0.85,50,14,
+CP-LACE,Glove laces,component,buy,pair,,0.60,50,14,
+CP-LBL,Woven label set,component,buy,set,,0.35,50,14,
+CP-CHN,Chain and swivel kit,component,buy,kit,,7.50,50,14,
+PK-BOX,Retail glove box,component,buy,each,,0.95,7,7,
+PK-CTN,Large shipping carton,component,buy,each,,3.20,7,7,

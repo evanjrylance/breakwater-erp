@@ -1,0 +1,28 @@
+name: Tests
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      matrix:
+        python-version: ["3.12", "3.14"]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Simulate the company history
+        run: python generate_data.py
+      - name: Check the simulated records
+        run: python check_data.py
+      - name: Check the database design
+        run: python check_design.py
+      - name: Run the tests
+        run: python -m unittest discover -s tests -t .

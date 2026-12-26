@@ -1,0 +1,5 @@
+work_center_id,name,stations,hours_per_day,efficiency,labor_rate
+WC-CUT,Cutting,2,8,0.85,32
+WC-FOAM,Foam core forming,2,8,0.85,32
+WC-SEW,Stitching,9,8,0.85,32
+WC-FIN,Assembly and packing,5,8,0.85,32
